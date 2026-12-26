@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="656" height="308" viewBox="0 0 656 308" role="img" aria-labelledby="title description">
+  <title id="title">NetDash medium widget with example data</title>
+  <desc id="description">Home Wi-Fi with public IP 203.0.113.42, DNS resolver 1.1.1.1, a 32 ms request and a saved 125 Mbps download. VPN is estimated off and all four checks pass.</desc>
+  <defs>
+    <linearGradient id="background" x2="0" y2="1">
+      <stop stop-color="#030603"/>
+      <stop offset="1" stop-color="#0a140a"/>
+    </linearGradient>
+  </defs>
+  <rect width="656" height="308" rx="42" fill="url(#background)"/>
+  <g font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#00ff41">
+    <text x="26" y="38" font-size="19" font-weight="bold">root@net:~$ netstat --live</text>
+    <text x="630" y="38" font-size="16" text-anchor="end" fill="#2e8b3e">14:32:08 sc:2m</text>
+    <g fill="#2e8b3e" font-weight="bold">
+      <text x="26" y="73">PUB</text>
+      <text x="26" y="99">V6</text>
+      <text x="26" y="125">ISP</text>
+      <text x="26" y="151">LOC</text>
+      <text x="26" y="177">DNS</text>
+      <text x="26" y="203">IP</text>
+      <text x="338" y="73">VPN</text>
+      <text x="338" y="99">SEC</text>
+      <text x="338" y="125">NET</text>
+      <text x="338" y="151">GW</text>
+      <text x="338" y="177">LAN</text>
+      <text x="338" y="203">LAT</text>
+      <text x="338" y="229">SPD</text>
+    </g>
+    <text x="72" y="73" fill="#35e0d0">203.0.113.42</text>
+    <text x="72" y="99">none</text>
+    <text x="72" y="125">Example Networks</text>
+    <text x="72" y="151">Portland, US</text>
+    <text x="72" y="177">1.1.1.1 (public)</text>
+    <text x="72" y="203" fill="#2e8b3e">same 2h (0chg)</text>
+    <text x="384" y="73" fill="#ffb000">OFF</text>
+    <text x="384" y="99">SECURE</text>
+    <text x="384" y="125">WIFI Home</text>
+    <text x="384" y="151">192.168.1.1 ~</text>
+    <text x="384" y="177">192.168.1.24</text>
+    <text x="384" y="203">32ms</text>
+    <path d="M440 204v-2h10v-2h10v2h10v-14h10v10h10v2h10v-6h10v4h10v6Z"/>
+    <text x="384" y="229" fill="#2e8b3e">125Mbps 14m</text>
+    <g font-size="16">
+      <text x="26" y="282" font-weight="bold" fill="#2e8b3e">chk:</text>
+      <text x="82" y="282">+portal</text>
+      <text x="166" y="282">+https</text>
+      <text x="240" y="282">+dns</text>
+      <text x="296" y="282">+ipv6</text>
+    </g>
+  </g>
+</svg>
